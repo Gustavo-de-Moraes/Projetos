@@ -9,7 +9,7 @@ body{
 /* ABA DE CIMA DO SITE COM SEUS LINKS E UM BOTÃO DE CADASTRO*/
 
 
-.navbar {
+.navbar .navbar {
     position: fixed;
     top: 0;
     left: 0;
@@ -181,7 +181,7 @@ main h1 {
 }
 
 .category {
-  color: #5145cd;
+  color: #45cd45;
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 1px;
@@ -227,26 +227,28 @@ button {
   width: 100%;
   padding: 13px;
   border: none;
-  border-radius: 9px;
-  background: #5145cd;
+  border-radius: 5px;
+  background: #2b6438;
   color: white;
   font-size: 15px;
   font-weight: bold;
   cursor: pointer;
   transition: 0.3s;
+  
 }
 
 button:hover {
-  background: #392da8;
+  background: #28a745;
 }
 
 .buy-btn {
   margin-top: 10px;
-  background: #ff4d6d;
+  background: #28a745;
+  border-radius: 5px;
 }
 
 .buy-btn:hover {
-  background: #e63252;
+  background: #218838;
 }
 
 #message {

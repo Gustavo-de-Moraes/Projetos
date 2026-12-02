@@ -10,7 +10,7 @@
 </head>
 <body>
     <!--NAVBAR COM LINKS-->
-   
+    <div class="position-fixed" style="width: 100%; z-index: 9999;">
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
             <a class="navbar-brand" style ="font-size: 35px;">Overdrive Tech</a>
@@ -20,25 +20,33 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                 <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Início</a>
+                <a class="nav-link active" aria-current="page" href="#inicio">Início</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="#">Produtos</a>
+                <a class="nav-link" href="#produtos">Produtos</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="#">Contatos</a>
+                <a class="nav-link" href="#contatos">Contatos</a>
                 </li>
 
 
                 <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    Dropdown
+                    Compra
                 </a>
                 <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">Action</a></li>
-                    <li><a class="dropdown-item" href="#">Another action</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    <li><a class="dropdown-item" href="#">Favoritos</a></li>
+                    
+                    <!--
+                     <div class="cart">
+                        Carrinho <span id="cartCount">0</span><li>
+                    </div>
+                    -->
+                    
+                    
+                    <div class="cart">
+                        <li><a class="dropdown-item" href="#" id="cartCount">Carrinho 0</a></li>
+                    </div>
                 </ul>
                 </li>
 
@@ -58,13 +66,14 @@
             </div>
         </div>
     </nav>
+    </div>
     
 
  
    
 
 <!--PRIMEIRA PAGINA-->
-    <section class="hero">
+    <section class="hero" id="inicio">
         <div>
         <h1>Build accessible interfaces faster</h1>
         <p>Create design systems that delight users and empower teams.</p>
@@ -108,29 +117,11 @@
 
 
     <!--segunda parte do site-->
-    <!--
-    <section class="secao2"id="Produtos">
-      <div class="produ">
-
-        <div class="Imagens">
-              <a target="_blank" href="img/OIP (1).webp ">
-              <img src="img/OIP (1).webp " alt="Placa mãe ASUS" width="600" height="400">
-              </a>
-            <div class="desc">Placa mãe Asus Prime Mini/ ltx H510t/ Ddr4/ lga 1200 Oem </div>
-
-            
-            <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">450</span>
-              <span class="centavos">,00</span>
-           </div>
-           
-
-        </div>
+   
             
 
         
-
+    <!--
 
         <div class="Imagens">
            <a target="_blank" href="img/OIP (2).webp">
@@ -195,7 +186,7 @@
     </section>
     -->
 
-        <main>
+        <main class="secao2" id="produtos">
         <h1>Produtos em Destaque</h1>
         <p class="subtitle">Encontre seu produto favorito!</p>
 
@@ -213,19 +204,19 @@
 
                 <div class="product-info">
 
-                    <p class="category">CALÇADOS ESPORTIVOS</p>
+                    <p class="category">PLACAS MÃES</p>
 
-                    <h2>Tênis Esportivo</h2>
+                    <h2>Placa mãe Asus Prime Mini</h2>
 
                     <div class="rating">⭐⭐⭐⭐⭐ <span>(4.8)</span></div>
 
                     <div class="price">
-                        <strong>R$ 139,90</strong>
-                        <del>R$ 199,90</del>
+                        <strong>R$ 430,90</strong>
+                        <del>R$ 450,90</del>
                     </div>
 
                     <p class="description">
-                        Tênis confortável e estiloso para o dia a dia.
+                        Placa mãe compacta com excelente desempenho para uso geral.
                     </p>
 
                     <button class="addToCart">Adicionar ao Carrinho</button>
@@ -249,19 +240,19 @@
 
                 <div class="product-info">
 
-                    <p class="category">CALÇADOS ESPORTIVOS</p>
+                    <p class="category">PLACAS DE VÍDEO</p>
 
-                    <h2>Tênis Premium</h2>
+                    <h2>Placa de video Nvidia</h2>
 
                     <div class="rating">⭐⭐⭐⭐⭐ <span>(4.9)</span></div>
 
                     <div class="price">
-                        <strong>R$ 159,90</strong>
-                        <del>R$ 199,90</del>
+                        <strong>R$ 230,90</strong>
+                        <del>R$ 270,90</del>
                     </div>
 
                     <p class="description">
-                        Desempenho, conforto e qualidade para você.
+                        Desempenho, Otimo para jogos e produtividade.
                     </p>
 
                     <button class="addToCart">Adicionar ao Carrinho</button>
@@ -286,19 +277,19 @@
 
                 <div class="product-info">
 
-                    <p class="category">CALÇADOS ESPORTIVOS</p>
+                    <p class="category">SSDS</p>
 
-                    <h2>Tênis Premium</h2>
+                    <h2>SSD interno Crucial</h2>
 
                     <div class="rating">⭐⭐⭐⭐⭐ <span>(4.9)</span></div>
 
                     <div class="price">
-                        <strong>R$ 159,90</strong>
-                        <del>R$ 199,90</del>
+                        <strong>R$ 230,90</strong>
+                        <del>R$ 250,90</del>
                     </div>
 
                     <p class="description">
-                        Desempenho, conforto e qualidade para você.
+                        Ajudar a ganhar velocidade e desempenho para o seu computador.
                     </p>
 
                     <button class="addToCart">Adicionar ao Carrinho</button>
@@ -321,19 +312,19 @@
 
                 <div class="product-info">
 
-                    <p class="category">CALÇADOS ESPORTIVOS</p>
+                    <p class="category">PROCESSADORES</p>
 
-                    <h2>Tênis Premium</h2>
+                    <h2>Processador Intel CC150</h2>
 
                     <div class="rating">⭐⭐⭐⭐⭐ <span>(4.9)</span></div>
 
                     <div class="price">
-                        <strong>R$ 159,90</strong>
-                        <del>R$ 199,90</del>
+                        <strong>R$ 100,90</strong>
+                        <del>R$ 124,90</del>
                     </div>
 
                     <p class="description">
-                        Desempenho, conforto e qualidade para você.
+                        Processador para jogos e produtividade, com bom desempenho e velocidade.
                     </p>
 
                     <button class="addToCart">Adicionar ao Carrinho</button>
@@ -351,7 +342,7 @@
 
 
     <!--Terceira parte do site-->
-    <section class="secao3" id="Contatos">
+    <section class="secao3" id="contatos">
         
     <div class="e-help-cta-q4z8nc">
 

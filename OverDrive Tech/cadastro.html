@@ -6,6 +6,10 @@
      <meta charset="UTF-8">
      <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <link rel="stylesheet" href="css/cad.css">
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=person" />
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=mail" />
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=lock" />
+     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=call" />
      <title>Cadastro</title>
 </head>
 <body>
@@ -13,23 +17,88 @@
      <h2>Faça seu cadastro</h2>
 
      <form id="contato" action="#" method="post">
-       <img class="hadware" src="img/icons8-profile-96.png" alt="users" width="70" height="70" >
-       <label for="nome">Nome</label>
-       <input type="text" id="nome" name="nome" required>
 
-       <label for="email" >E-mail</label>
-       <input type="email" id="email" name="email" required>
+            <div class="campo">
+                  <label for="nome">Nome</label>
 
-       <label for="CPF">CPF</label> 
-       <input type="tex"  id="cpf" name="cpf"
-             placeholder="000.000.000-0"
-             maxlength="14" required>
+                  <div class="input-icon">
+                        <input 
+                        type="text" 
+                        id="nome" 
+                        name="nome" 
+                        required
+                        placeholder="Digite seu nome completo"
+                        >
+
+                        <span class="material-symbols-outlined">
+                          person
+                        </span>
+                  </div>
+            </div>
        
-          
+                  
+            <div class="campo">
+                  <label for="nome">Email</label>
 
-          <label for="telefone">Telefone</label>
-          <input type="tel" id="telefone" name="telefone"
-                placeholder="(00) 00000-0000" required>
+                  <div class="input-icon">
+                        <input 
+                        type="text" 
+                        id="nome" 
+                        name="nome" 
+                        required
+                        placeholder="Digite seu nome completo"
+                        >
+
+                         
+                        <span class="material-symbols-outlined">
+                          mail
+                        </span>
+                  </div>
+            </div>      
+      
+            <div class="campo">
+                  <label for="nome">CPF</label>
+
+                  <div class="input-icon">
+                        <input 
+                        type="text" 
+                        id="nome" 
+                        name="nome" 
+                        required
+                        placeholder="Digite seu nome completo"
+                        >
+
+                         
+                       <span class="material-symbols-outlined">
+                          lock
+                       </span>
+
+                  </div>
+            </div>      
+       
+       
+           <div class="campo">
+                  <label for="nome">Telefone</label>
+
+                  <div class="input-icon">
+                        <input 
+                        type="text" 
+                        id="nome" 
+                        name="nome" 
+                        required
+                        placeholder="Digite seu nome completo"
+                        >
+
+                         
+                       <span class="material-symbols-outlined">
+                          call
+                       </span>
+
+                  </div>
+            </div>      
+       
+
+          
           
           
           
@@ -38,7 +107,7 @@
 
     </form>
 
-
+  
 
 </body>
 </html>
