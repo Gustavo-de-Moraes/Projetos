@@ -1,50 +1,4 @@
 
-/*
-const wrapper = document.querySelector('.wrapper'),
-    carousel = document.querySelector('.carousel'),
-    imagem = document.querySelectorAll('.img'),
-    buttons = document.querySelectorAll('.button');
-
-
-
-let  imageIndex = 1,
-    intervalId;
-
-const autoSlide = () => {
-    intervalId = setInterval(() => slideimage(++imageIndex), 2000);
-};
-
-autoSlide();
-
-
-
-
-
-const slideimage = () => {
-
-        imageIndex = imageIndex === imagem.length ? 0 : imageIndex < 0 ? imagem.length - 1 : imageIndex;
-
-    carousel.style.transform = `translate(-${imageIndex * 100}%)`;
-};
-
-const updateClick = (e) => {
-
-    clearInterval(intervalId);
-    imageIndex += e.target.id === "next" ? 1 : -1;
-    slideimage(imageIndex);
-    autoSlide();
-
-    console.log("clicked");
-
-};
-
-buttons.forEach((button) => button.addEventListener('click', updateClick));
-
-wrapper.addEventListener('mouseover', () => clearInterval(intervalId));
-
-wrapper.addEventListener('mouseleave', autoSlide);
-*/
-
 
 const carousel = document.querySelector(".carousel");
 const imagens = document.querySelectorAll(".carousel img");
@@ -102,3 +56,89 @@ window.addEventListener("load", atualizarCarrossel);
 
 window.addEventListener("resize", atualizarCarrossel);
 
+const swiper = new Swiper('.product-swiper', {
+
+            slidesPerView: 1,
+            spaceBetween: 30,
+
+            loop: true,
+
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+
+            keyboard: {
+                enabled: true,
+            },
+
+            grabCursor: true,
+
+        });
+
+
+/*
+const menuToggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+menuToggle.addEventListener("click", () => {
+
+    menu.classList.toggle("active");
+
+    menuToggle.classList.toggle("active");
+
+    const aberto = menu.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", aberto);
+
+    menuToggle.setAttribute(
+        "aria-label",
+        aberto ? "Fechar menu" : "Abrir menu"
+    );
+
+});
+*/
+
+
+const menuToggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+if (menuToggle && menu) {
+
+    menuToggle.addEventListener("click", () => {
+
+        menu.classList.toggle("active");
+        menuToggle.classList.toggle("active");
+
+        const aberto = menu.classList.contains("active");
+
+        menuToggle.setAttribute("aria-expanded", aberto);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            aberto ? "Fechar menu" : "Abrir menu"
+        );
+
+    });
+
+    // Fechar ao clicar em um link
+    menu.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            menu.classList.remove("active");
+            menuToggle.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Abrir menu");
+
+        });
+
+    });
+
+}

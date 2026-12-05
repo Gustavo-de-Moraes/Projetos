@@ -5,8 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">   
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+    </style>
+    <!-- Ícones -->
+    <link rel="stylesheet"
+
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0">
+     <!-- CSS do Swiper -->
+    
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    
     <title>Nike</title>
-    <script src="js/iteracao-imagem.js" defer></script>
 </head>
 <body>
     <!-- ABA DE LINKS-->
@@ -20,9 +33,16 @@
                     </div>
                     
                    
+                     <!-- BOTÃO HAMBÚRGUER -->
+                    <button class="menu-toggle" id="menu-toggle"
+                            aria-label="Abrir menu"
+                            aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
             
-            
-                    <ul class ="menu">
+                    <ul class ="menu" id="menu">
                         <li><a href="#inicio">Inicio</a></li>
                         <li><a href="#masculino">Masculino</a></li>
                         <li><a href="#feminino">Feminino</a></li>
@@ -53,13 +73,13 @@
       </header>
 
     <!--INICIO DA PRIMEIRA SEÇÃO DA PAGINA-->
-    <section class="wrapper">
+    <section class="wrapper" id = "inicio">
         <div><!--ABA DE TITULO E DO COMENTARIO A ESQUERDA-->    
-            <h1>Build accessible interfaces faster</h1>
-            <p>Explore nossa coleção de produtos<br>
+            <h1 class="titulo-inicio">Nova Camisa Do Brasil</h1> 
+            <p class ="comentario-inicio ">Explore nossa coleção de produtos<br>
             e encontre o que você precisa para<br>
             ter a Melhor escolha</p>
-            <a class="cta" href="#">Start prototyping</a>
+            <a class="cta" href="#masculino" id ="masculino">Ver Produtos</a>
         </div>
         
         
@@ -67,8 +87,9 @@
         <div class="imagem-conteiner"><!--IMAGEM A DIREITA-->
                 <i class="fa-solid fa-arrow-left button" id="prev" href=#></i>
                 <div class ="carousel">
-                       <img src="img/06236351A5.avif" alt="" />
-                       <img src="img/eccc7b83-8080-46dd-bf4f-421df29faed8___2d0f3117d59347883972cf82b26c8349.webp" alt="" />
+                       <img src="https://imgnike-a.akamaihd.net/strapi/nike/P2_A_WBNT_H_DT_HO_26_dd58fb639b/P2_A_WBNT_H_DT_HO_26_dd58fb639b.jpg" alt="" />
+                       <img src="data:image/webp;base64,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" alt="" />
+                       <img src="https://imgnike-a.akamaihd.net/360x360/11059651.jpg" alt="" />
                 </div>
                 <i class="fa-solid fa-arrow-right button" id="next" href="#"></i>
         </div>
@@ -76,279 +97,1179 @@
 
 
 
-    <!--SEÇÃO 1-->      
-    <section class="secao1" id="masculino">
-        <h2>Masculino</h2>
-        <p>Descubra coleções pensadas para conforto, estilo e performance em cada detalhe.</p>
-        
-      <div class ="produtos">
-
-
-        <div class ="produto">
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        <img src="img/174f046c7e975b9021fc1dd1eecbcf3d.jpg" alt="Tênis masculino Nike da imagem 1" width="300">
-        <div class="desc">SSD internal/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-
-        <div class="produto">
-        <img src="img/JD8-9434-010_zoom1.avif" alt="Tênis masculino Nike JD8-9434-010" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-
-
-        <div class="produto">
-        <img src="img/013350IDA5.avif" alt="Tênis masculino Nike 013350IDA5" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-
-
-        <div class="produto">
-        <img src="img/OIP (2).webp" alt="Tênis masculino Nike da imagem 4" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-        
-
-        <div class="produto">
-        <img src="img/OIP (3).webp" alt="Tênis masculino Nike da imagem 5" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-
-        <div class="produto">
-        <img src="img/c9e6b1e2b91e28846bde63e4919a942c.jpg" alt="Tênis masculino Nike da imagem 6" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div> 
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-        
-        <div class="produto">
-        <img src="img/695167.webp" alt="Tênis masculino Nike modelo 695167" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-
-        <div class="produto">
-        <img src="img/OIP (4).webp" alt="Tênis masculino Nike da imagem 8" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-              <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        </div>
-      </div>
-
-    </section>
-
-    <!--SEÇÃO 2-->
-    <section class="secao2" id="feminino">
-        <h2>Feminino</h2>
-        <p>Explore looks modernos e peças versáteis para o dia a dia com personalidade.</p>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        <img src="img/OIP.webp" alt="Tênis feminino Nike da imagem 1" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/024900IDA4.avif" alt="Tênis feminino Nike 024900IDA4" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/OIP (5).webp" alt="Tênis feminino Nike da imagem 3" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/OIP (6).webp" alt="Tênis feminino Nike da imagem 4" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        
-        <img src="img/OIP (7).webp" alt="Tênis feminino Nike da imagem 5" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-
-        <img src="img/023826ND.webp" alt="Tênis feminino Nike 023826ND" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a  href="" target="_blank">Adicionar ao Carrinho</a>   
-
-
-        <img src="img/blusa-de-moletom-nike-feminino-img.avif" alt="Blusa de moletom feminina Nike" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-
-        <img src="img/97932801.avif" alt="Produto Nike feminino modelo 97932801" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        
-    </section>
-
-
-
-    <!--SEÇÃO 3-->
-    <section class="secao3" id="calcados">
-        <h2>Calçados</h2>
-        <p>Encontre os melhores modelos para corrida, lifestyle e uso casual com tecnologia Nike.</p>
-
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-        <img src="img/0256987TA4.avif" alt="Tênis Nike modelo 0256987TA4" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/Nike-Air-Vapor-Advantage-Mens-Tennis-Shoe-599359_414_E_PREM.webp" alt="Tênis masculino Nike Air Vapor Advantage" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/OIP (1).webp" alt="Tênis Nike da imagem 3" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/Nike-Air-Force-1-feminino-branco-com-dourado.jpg" alt="Tênis feminino Nike Air Force 1 branco e dourado" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/sg-11134201-7rbko-llnoyj4tx1i251.jpg" alt="Tênis Nike da imagem 5" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/OIP (8).webp" alt="Tênis Nike da imagem 6" width="300">
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/OIP (9).webp" alt="Tênis Nike da imagem 7" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>
-
-        <img src="img/024169ID.avif" alt="Tênis Nike modelo 024169ID" width="300"> 
-        <div class="desc">SSD interno Crucial/ NVMe M.2/ T500 1tbGen4 </div>
-        <div class="preco">
-              <span  class="moeda">R$</span>
-               <span class="valor">250</span>
-              <span class="centavos">,90</span>
-        </div>
-        <a href="" target="_blank">Adicionar ao Carrinho</a>   
-        
-    </section>
-
-
-
-
-
-
-      
     
+    <!--SEÇÃO 1-->     
+
+    
+    <h1>MASCULINO</h1>
+    <p class ="subtitulomasculinno">Descubra coleções pensadas para conforto, estilo e performance em cada detalhe.</p>
+
+    <div class="container-cards">
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/174f046c7e975b9021fc1dd1eecbcf3d.jpg"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!--SEGUNDO PRODUTO-->
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/JD8-9434-010_zoom1.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/013350IDA5.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (2).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (3).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/c9e6b1e2b91e28846bde63e4919a942c.jpg"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/695167.webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (4).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+<!--SEÇÃO FEMININO-->
+<section id="feminino">
+    <h1>FEMININO</h1>
+    <p class ="subtitulomasculinno">Explore looks modernos e peças versáteis para o dia a dia com personalidade.</p>
+    
+    <div class="container-cards">
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP.webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!--SEGUNDO PRODUTO-->
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/024900IDA4.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (5).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (6).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (7).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/023826ND.webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/blusa-de-moletom-nike-feminino-img.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/97932801.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+
+</div>
+    
+
+
+
+</section>
+
+<!--SEÇÃO CALÇADOS-->
+<section id = "calcados">
+      <h1>CALÇADOS</h1>
+      <p class ="subtitulomasculinno">Encontre os melhores modelos para corrida, lifestyle e uso casual com tecnologia Nike.</p>
+
+      <div class="container-cards">
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/0256987TA4.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!--SEGUNDO PRODUTO-->
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/Nike-Air-Vapor-Advantage-Mens-Tennis-Shoe-599359_414_E_PREM.webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Nike-Air-Vapor-Advantage</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (1).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/Nike-Air-Force-1-feminino-branco-com-dourado.jpg"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Nike Air Force branco Feminino</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+    
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/sg-11134201-7rbko-llnoyj4tx1i251.jpg"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (8).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/024169ID.avif"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="card-produto">
+
+        <!-- Imagem e desconto -->
+        <div class="imagem-produto">
+
+            <span class="selo">COMPRE NO SITE<br>Retira na Loja</span>
+
+            <span class="desconto">-25%</span>
+
+            <img
+                src="img/OIP (9).webp"
+                alt="Geladeira Panasonic 391L BT44PV3"
+            >
+
+        </div>
+
+        <!-- Informações do produto -->
+        <div class="info-produto">
+
+            <p class="loja">Zema Marketplace</p>
+
+            <p class="avaliacao">⭐ 3 querem</p>
+
+            <h3>Geladeira Panasonic 391L BT44PV3</h3>
+
+            <div class="precos">
+                <s>R$ 170.00</s>
+
+                <p class="preco-atual">R$ 127,50</p>
+            </div>
+
+            <p class="parcelamento">
+                4x R$ 45,49 sem juros
+            </p>
+
+            <button class="btn-carrinho">
+                + Adicionar ao carrinho
+            </button>
+            
+            <button class="btn-carrinho">
+                Compre Agora
+            </button>
+
+        </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+    
+    <script src="js/iteracao-imagem.js" defer></script>
 </body>
 </html>

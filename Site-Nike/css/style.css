@@ -19,6 +19,7 @@ body{
 }
  
 
+
 /*INICIO DA PARTE DE LINKS*/
 
 header{
@@ -31,9 +32,12 @@ header{
 header nav{
     position: fixed;
     z-index: 9999;
-    height: 100vh;
+    height: auto;
     width: 100%;
     padding: 12px;
+    top:0;
+    left:0;
+    box-sizing: border-box;
 }
 
 
@@ -46,6 +50,10 @@ nav .navbar{
     margin: 20px auto 2px auto;
     border-radius: 999px;
     padding: 10px 20px;
+
+    box-sizing: border-box;
+    gap: 20px;
+    max-width: 1600px;
 }
 
 .navbar .logo{
@@ -97,8 +105,8 @@ nav .navbar{
 }
 
 .menu li a:hover{
-    background-color: #7928ca;
-    color: #00d4ff;
+    background-color: #fff;
+    color: #000;
     transform: translateY(-3px);
     box-shadow: 0 5px 20px rgba(0, 170, 255, 0.3)
 }
@@ -147,7 +155,7 @@ nav .navbar{
 
 .icons a {
     font-size: 22px;
-    color: black;
+    color: #fff;
     text-decoration: none;
     transition: 0.3s;
 }
@@ -156,9 +164,403 @@ nav .navbar{
     color: gray;
 }
 
+/*
+        
+
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+
+            width: 30px;
+            height: 22px;
+
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .menu-toggle span {
+            width: 100%;
+            height: 3px;
+            background: white;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        
+
+        .menu-toggle.active span:nth-child(1) {
+            transform: translateY(9.5px) rotate(45deg);
+        }
+
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .menu-toggle.active span:nth-child(3) {
+            transform: translateY(-9.5px) rotate(-45deg);
+        }
+
+
+        
+
+        @media screen and (max-width: 850px) {
+
+            .menu-toggle {
+                display: flex;
+                order: 2;
+            }
+
+            .navbar .menu {
+                display: none;
+                order: 5;
+
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+
+                padding: 15px 0;
+                gap: 15px;
+            }
+
+            .navbar .menu.active {
+                display: flex;
+            }
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+        }
+
+
+        
+
+        @media screen and (max-width: 1100px) {
+
+            nav .navbar {
+                width: 95%;
+                gap: 12px;
+                padding: 12px 15px;
+            }
+
+            .navbar .logo {
+                font-size: 23px;
+            }
+
+            .menu li a {
+                font-size: 18px;
+            }
+
+            .navbar .menu {
+                gap: 8px;
+            }
+
+            .navbar .search-box {
+                width: 140px;
+            }
+
+            .icons {
+                gap: 10px;
+            }
+        }
+
+
+       
+
+        @media screen and (max-width: 850px) {
+
+            nav .navbar {
+                width: 96%;
+                flex-wrap: wrap;
+                justify-content: space-between;
+                border-radius: 25px;
+            }
+
+            .navbar .logo {
+                font-size: 23px;
+            }
+
+            .navbar .menu {
+                order: 3;
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+                padding-top: 10px;
+            }
+
+            .menu li a {
+                font-size: 17px;
+            }
+
+            .navbar .search-box {
+                width: 160px;
+            }
+        }
+
+
+        
+
+        @media screen and (max-width: 576px) {
+
+            header {
+                height: 100px;
+            }
+
+            header nav {
+                padding: 5px;
+            }
+
+            nav .navbar {
+                width: 100%;
+                margin-top: 8px;
+                padding: 12px;
+                border-radius: 20px;
+                gap: 12px;
+            }
+
+            .navbar .logo {
+                font-size: 19px;
+            }
+
+            .navbar .menu {
+                order: 3;
+                width: 100%;
+                gap: 8px;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .menu li a {
+                font-size: 15px;
+                padding: 4px;
+            }
+
+            .navbar .search-box {
+                width: 100%;
+                max-width: 180px;
+                height: 38px;
+            }
+
+            .search-box input[type="text"] {
+                font-size: 13px;
+                padding-left: 35px;
+            }
+
+            .search-box a {
+                font-size: 16px;
+            }
+
+            .icons {
+                gap: 10px;
+            }
+
+            .icons a {
+                font-size: 19px;
+            }
+        }
+
+
+        
+
+        @media screen and (max-width: 380px) {
+
+            nav .navbar {
+                padding: 10px;
+                gap: 8px;
+            }
+
+            .navbar .logo {
+                font-size: 16px;
+            }
+
+            .navbar .search-box {
+                max-width: 130px;
+            }
+
+            .icons {
+                gap: 7px;
+            }
+
+            .icons a {
+                font-size: 17px;
+            }
+
+            .menu li a {
+                font-size: 13px;
+            }
+        }
+*/
 
 /*FIM DA PARTE DE LINKS*/
 
+
+/* AJUSTES GERAIS DA NAVBAR */
+
+.navbar .search-box {
+    width: 180px;
+    flex-shrink: 1;
+}
+
+.search-box input[type="text"] {
+    width: 100%;
+}
+
+.icons {
+    margin-left: 0;
+    flex-shrink: 0;
+}
+
+/* BOTÃO HAMBÚRGUER */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* ANIMAÇÃO DO BOTÃO */
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(9.5px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-9.5px) rotate(-45deg);
+}
+
+
+/* TABLETS E CELULARES */
+
+@media screen and (max-width: 850px) {
+
+    nav .navbar {
+        width: 95%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        border-radius: 20px;
+    }
+
+    .navbar .logo {
+        order: 1;
+        font-size: 23px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        order: 2;
+    }
+
+    .navbar .icons {
+        order: 3;
+        gap: 12px;
+    }
+
+    .navbar .search-box {
+        order: 4;
+        width: 100%;
+        max-width: 100%;
+        height: 40px;
+    }
+
+    .navbar .menu {
+        display: none;
+        order: 5;
+
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+
+        padding: 15px 0;
+        margin: 0;
+    }
+
+    .navbar .menu.active {
+        display: flex;
+    }
+
+    .menu li a {
+        font-size: 18px;
+    }
+}
+
+
+/* CELULARES */
+
+@media screen and (max-width: 576px) {
+
+    header nav {
+        padding: 5px;
+    }
+
+    nav .navbar {
+        width: 100%;
+        margin-top: 8px;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .navbar .logo {
+        font-size: 19px;
+    }
+
+    .menu-toggle {
+        width: 26px;
+        height: 20px;
+    }
+
+    .navbar .icons {
+        gap: 10px;
+    }
+
+    .icons a {
+        font-size: 19px;
+    }
+
+    .menu li a {
+        font-size: 16px;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media screen and (max-width: 380px) {
+
+    .navbar .logo {
+        font-size: 16px;
+    }
+
+    .navbar .icons {
+        gap: 7px;
+    }
+
+    .icons a {
+        font-size: 17px;
+    }
+
+}
 
 
 
@@ -177,6 +579,28 @@ nav .navbar{
     gap: 40px;
 }
 
+.titulo-inicio {
+    font-size: 40px;
+    text-transform: uppercase;
+    background: linear-gradient(to right, green,yellow,blue,#fff);
+    background-clip: text;
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation:animate-gradient 3s linear infinite;
+}
+
+@keyframes animate-gradient {
+    0%{
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 200%;
+    }
+}
+
+
 .imagem-conteiner {
     height: 500px;
     width: 500px;
@@ -185,13 +609,9 @@ nav .navbar{
 }
 
 .comentario-inicio {
-    max-width: 300px;
-    font-size: 40px;
-    flex-direction: column;
-    margin:0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    color:#fff;
+    font-size: 18px;
+   
 }
 
 .carousel {
@@ -212,7 +632,15 @@ nav .navbar{
     flex-shrink: 0;
 }
 
-.wrapper i.button {
+
+.imagem-conteiner {
+    height: 500px;
+    width: 500px;
+    overflow: hidden;
+    position: relative;
+}
+
+.imagem-conteiner i.button {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -221,7 +649,8 @@ nav .navbar{
     border-radius: 50%;
     text-align: center;
     line-height: 36px;
-    color: white;
+    color: #000;
+    background-color: #fff;
     cursor: pointer;
     z-index: 10;
 }
@@ -234,106 +663,198 @@ i#next {
     right: 10px;
 }
 
-
-/* SEÇÃO 1 */
-
-.secao1 {
-    padding: 40px;
+.wrapper i.button {
+    transition: 0.3s ease;
 }
 
-.secao1 h2 {
-    font-size: 35px;
-    margin-bottom: 10px;
+.wrapper i.button:hover {
+    background-color: #000;
+    color: #fff;
+    transform: translateY(-50%) scale(1.15);
 }
 
-.secao1 p {
-    margin-bottom: 30px;
+.cta {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(90deg, #000, gray);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+    margin-top: 20px;
 }
 
-/* Grid dos produtos */
-.produtos {
+.cta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(237, 235, 240, 0.5);
+}
+
+
+/* SEÇÃO MASCULINO */
+
+.container-cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
+    grid-template-columns:repeat(4, 1fr);
+    justify-content: center;
+    gap: 20px;
 }
 
-/* Card */
-.produto {
-    border: 1px solid #ddd;
-    border-radius: 10px;
+/*
+Como funciona?
+- display: grid: ativa o sistema de grade.
+- grid-template-columns: repeat(4, 1fr): cria 4 colunas de tamanhos iguais.
+- gap: 20px: cria espaçamento entre os cards.
+- padding: 20px: cria espaçamento interno do container.
+*/
+
+
+.card-produto {
+    width: 280px;
     padding: 15px;
-    text-align: center;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
     transition: 0.3s;
 }
 
-.produto:hover {
+.card-produto:hover {
     transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* Imagens */
-.produto img {
+.imagem-produto {
+    position: relative;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem-produto img {
     width: 100%;
-    height: 250px;
+    height: 200px;
     object-fit: contain;
 }
 
-/* Descrição */
-.desc {
-    font-size: 16px;
-    margin: 15px 0;
-}
-
-/* Preço */
-.preco {
-    margin: 10px 0 20px;
-    color: #111;
+.selo {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    background-color: #fff;
+    color: #000;
+    padding: 6px;
+    border-radius: 5px;
+    font-size: 10px;
     font-weight: bold;
 }
 
-.moeda {
+.desconto {
+    position: absolute;
+    top: 5px;
+    right: 0;
+    background-color: #000;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.info-produto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.loja {
+    color: #777;
+    font-size: 12px;
+}
+
+.avaliacao {
+    font-size: 12px;
+}
+
+.info-produto h3 {
     font-size: 15px;
+    min-height: 40px;
 }
 
-.valor {
-    font-size: 25px;
+.precos s {
+    color: #999;
+    font-size: 13px;
 }
 
-.centavos {
-    font-size: 15px;
+.preco-atual {
+    color: #000;
+    font-size: 23px;
+    font-weight: bold;
 }
 
-/* Botão */
+.parcelamento {
+    font-size: 13px;
+    color: #555;
+}
+
 .btn-carrinho {
-    display: block;
-    background-color: black;
-    color: white;
-    text-decoration: none;
+    width: 100%;
     padding: 12px;
-    border-radius: 25px;
+    border: none;
+    border-radius: 7px;
+    background-color: #000;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
     transition: 0.3s;
 }
 
-.btn-carrinho:hover {
-    background-color: #444;
+h3{
+    color:#000;
 }
 
-/* Tablet */
+.btn-carrinho:hover {
+    background-color: gray;
+}
+
+/* Tablets */
 @media (max-width: 900px) {
-    .produtos {
+    .container-cards {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-/* Celular */
+/* Celulares */
 @media (max-width: 500px) {
-    .produtos {
+    .container-cards {
         grid-template-columns: 1fr;
-    }
-
-    .secao1 {
-        padding: 20px;
     }
 }
 
+
+/* Responsividade:
+Computador: 4 cards por linha.
+Tablet: 2 cards por linha.
+Celular: 1 card por linha.
+*/
+
+
+
+
+
+/* TÍTULO PRINCIPAL */
+h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+.subtitulomasculinno {
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
 
