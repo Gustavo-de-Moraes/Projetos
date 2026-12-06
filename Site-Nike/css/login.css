@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+*{
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+/*Configurações do body*/
+body{
+    background-color: #2c2929;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*Configurações do container*/
+.container{
+    position: relative;
+    width: 850px;
+    height: 550px;
+    background-color: #fff;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+    overflow: hidden;
+}
+
+.container h2{
+    font-size:36px;
+    margin: -10px 0;
+}
+
+.container p{
+    font-size: 16px;
+    margin: 15px 0;
+}
+
+form{
+    width:100%;
+}
+
+.form-box{
+    position: absolute;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    transition: 0.5s ease-in-out 1.2s;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    z-index: 1;
+    visibility: 0s 1s;
+    text-align: center;
+
+}

@@ -3,18 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="css/login.css">
+    <title>Login e Cadastro</title>
 </head>
 <body>
-    <form action="#" method="post">
-        <h1> Entre com suas credenciais</h1>
-        <label for="email">E-mail</label>
-        <input type="email" id="email" name="email" autocomplete="email" required>
+    <div class="container">
+        <!-- Formulário de Login -->
+        <div class="form-box login">
+            <form action="login.php" method="POST">
+                <h2>Login</h2>
+                <div class="input-box">
+                    <input type="email" name="email" required
+                    placeholder="Digite seu Email"
+                    >
+                    <span class="icon"><i class="fas fa-envelope"></i></span>
 
-        <label for="senha">Senha</label>
-        <input type="password" id="senha" name="senha" autocomplete="current-password" required>
+                </div>
+                <div class="input-box">
+                    <input type="password" name="senha" required
+                    placeholder="Digite sua Senha"
+                    >
+                    <span class="icon"><i class="fas fa-lock"></i></span>
+                </div>
 
-        <button type="submit" onclick="alert('Login realizado com sucesso!')">Entrar</button>
-    </form>
+                <div class="remember-forgot">
+                    <label><input type="checkbox"> Lembrar-me</label>
+                    <a href="#">Esqueceu a senha?</a>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <p>Ou logue com outras redes sociais</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </form>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         
+        <!-- Formulário de Cadastro -->
+        <div class="form-box cadastro">
+         <form action="login.php" method="POST">
+                <h2>Cadastro</h2>
+                <div class="input-box">
+                    <span class="icon"><i class="fas fa-envelope"></i></span>
+                    <input type="email" name="email" required
+                    placeholder="Digite seu Email"
+                    >
+                    
+                </div>
+                <div class="input-box">
+                    <span class="icon"><i class="fas fa-lock"></i></span>
+                    <input type="password" name="senha" required
+                    placeholder="Digite sua Senha"
+                    >
+                    
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><i class="fas fa-user"></i></span>
+                    <input type="name" name="nome" required
+                    placeholder="Digite seu Nome"
+                    >
+                </div>
+                
+                <div class="input-box">
+                    <span class="icon"><i class="fas fa-phone"></i></span>
+                    <input type="telefone" name="telefone" required
+                    placeholder="Digite seu Telefone"
+                    >
+                </div>
+
+                
+                <button type="submit" class="btn">Cadastrar</button>
+                <p>Ou Cadastre com outras redes sociais</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-google"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </form>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+        <!--Toggle box -->
+        <div class="toggle-box">
+            <!--Toggle box Left-->
+            <div class="toggle-panel toggle-left">
+                <h1>Bem-vindo de volta!</h1>
+                <p>Para se manter conectado conosco, faça login com suas informações pessoais</p>
+                <button class="btn login-btn">Login</button>
+            
+            <!--Toggle box Right-->
+            <div class="toggle-panel toggle-right">
+                <h1>Olá, Amigo!</h1>
+                <p>Insira seus dados pessoais e comece sua jornada conosco</p>
+                <button class="btn cadastro-btn">Cadastro</button>
+            </div>
+        </div>
+
+    </div>
 </body>
 </html>
