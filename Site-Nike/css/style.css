@@ -1,8 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
 *{
    margin: 0;   
    padding: 0;  
    box-sizing: border-box;
-   font-family: 'Poppins', sans-serif; 
+   font-family: "Bebas Neue", sans-serif; 
    list-style: none;     
 }
 
@@ -124,7 +126,7 @@ nav .navbar{
     left: 0;
     top: 0;
     height: 90%;
-    width: 120%;
+    width: 140%;
     box-sizing: border-box;
     color: #2c3e50;
     font-size: 18px;

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,9 @@
         <!-- Formulário de Login -->
         <div class="form-box login">
             <form action="login.php" method="POST">
+                
                 <h2>Login</h2>
+                
                 <div class="input-box">
                     <input type="email" name="email" required
                     placeholder="Digite seu Email"
@@ -55,7 +57,7 @@
 
 
 
-
+        <input type="checkbox" name="lembrar" value="sim">
 
 
 
@@ -65,44 +67,49 @@
         <div class="form-box cadastro">
          <form action="login.php" method="POST">
                 <h2>Cadastro</h2>
+                <!--
                 <div class="input-box">
-                    <span class="icon"><i class="fas fa-envelope"></i></span>
                     <input type="email" name="email" required
                     placeholder="Digite seu Email"
                     >
-                    
+                    <span class="icon"><i class="fas fa-envelope"></i></span>
                 </div>
+                -->
+                
+                <!--
                 <div class="input-box">
-                    <span class="icon"><i class="fas fa-lock"></i></span>
                     <input type="password" name="senha" required
                     placeholder="Digite sua Senha"
                     >
-                    
+                    <span class="icon"><i class="fas fa-lock"></i></span>
                 </div>
+                -->
 
                 <div class="input-box">
-                    <span class="icon"><i class="fas fa-user"></i></span>
-                    <input type="name" name="nome" required
+                    <input type="text" name="nome" required
                     placeholder="Digite seu Nome"
                     >
+                    <span class="icon"><i class="fas fa-user"></i></span>
                 </div>
                 
                 <div class="input-box">
-                    <span class="icon"><i class="fas fa-phone"></i></span>
-                    <input type="telefone" name="telefone" required
+                    <input type="tel" name="telefone" required
                     placeholder="Digite seu Telefone"
                     >
+                    <span class="icon"><i class="fas fa-phone"></i></span>
                 </div>
 
                 
                 <button type="submit" class="btn">Cadastrar</button>
                 <p>Ou Cadastre com outras redes sociais</p>
+                <!--
                 <div class="social-icons">
                     <a href="#"><i class="fab fa-facebook-f"></i></a>
                     <a href="#"><i class="fab fa-twitter"></i></a>
                     <a href="#"><i class="fab fa-google"></i></a>
                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
                 </div>
+                -->
             </form>
         </div>
 
@@ -127,18 +134,22 @@
         <div class="toggle-box">
             <!--Toggle box Left-->
             <div class="toggle-panel toggle-left">
-                <h1>Bem-vindo de volta!</h1>
-                <p>Para se manter conectado conosco, faça login com suas informações pessoais</p>
-                <button class="btn login-btn">Login</button>
+                <h1>Olá, Seja Bem-Vindo!</h1>
+                <p>Ainda não Possui Uma Conta em nosso site?</p>
+                <button class="btn cadastro-btn">Cadastro</button>
+            </div>
             
             <!--Toggle box Right-->
             <div class="toggle-panel toggle-right">
                 <h1>Olá, Amigo!</h1>
-                <p>Insira seus dados pessoais e comece sua jornada conosco</p>
-                <button class="btn cadastro-btn">Cadastro</button>
+                <p>Já possui uma Conta conosco? entre com seus dados</p>
+                <button class="btn login-btn">Login</button>
             </div>
+
+
         </div>
 
     </div>
+    <script src="js/login.js"></script>
 </body>
 </html>

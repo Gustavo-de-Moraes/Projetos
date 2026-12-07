@@ -24,9 +24,9 @@ body{
     width: 850px;
     height: 550px;
     background-color: #fff;
-    margin: 0 auto;
+    margin: 20px;
     border-radius: 10px;
-    box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+    box-shadow: 0 0px 30px rgba(0,0,0,0.5);
     overflow: hidden;
 }
 
@@ -49,12 +49,172 @@ form{
     right: 0;
     width: 50%;
     height: 100%;
-    transition: 0.5s ease-in-out 1.2s;
     display: flex;
     align-items: center;
     padding: 40px;
     z-index: 1;
-    visibility: 0s 1s;
+    transition: 0.6s ease-in-out 1.2s,
+    visibility 0s 1s;
     text-align: center;
 
 }
+
+.container.active .form-box{
+    right: 50%;
+}
+
+.form-box.cadastro{
+    visibility: hidden;
+   
+}
+
+.container.active .form-box.cadastro{
+    visibility: visible;
+}
+
+
+.input-box{
+    position: relative;
+    margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    padding: 13px 50px  13px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    font-weight: 500;
+    background-color: #d4cdcd;
+    color:#333;
+}
+
+.input-box input::placeholder{
+    font-weight: 400;
+    color: #999;
+}
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    color: #999;
+    top:50%;
+    transform: translateY(-50%);
+}
+
+.remember-forgot{
+    margin: -15px 0 15px;
+}
+
+.remember-forgot a{
+    font-size: 14.5px;
+    color:#000;
+
+}
+
+.btn{
+    width: 100%;
+    height: 48px;
+    background-color: #2c2929;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    color:#fff;
+    outline: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+}
+
+.social-icons a{
+    display:inline-flex;
+    padding: 10px;
+    border: 2px solid #999;
+    font-size: 24px;
+    color: #999;
+    margin: 0 8px;
+}
+
+.toggle-box{
+    position:absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.toggle-box::before{
+    content: '';
+    position: absolute;
+    left: -250%;
+    width: 300%;
+    height: 100%;
+    background: #2c2929;
+    border-radius: 150px;
+    z-index: 2;
+    transition: 1.8s ease-in-out;
+}
+
+
+.container.active .toggle-box::before{
+    left:50%;
+}
+
+.toggle-panel{
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    color:#fff;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    transition: 0.6s ease-in-out;
+}
+
+.toggle-panel.toggle-left{
+    left:0;
+    /*
+    transition-delay: 1.2s;
+    */
+}
+
+.container.active .toggle-panel.toggle-left{
+    left: -50%;
+    /*
+    transition-delay: 0.6s;
+    */
+}
+
+.toggle-panel.toggle-right{
+    right:-50%;
+    /*
+    transition-delay: 0.6s;
+    */
+}
+
+.container.active .toggle-panel.toggle-right{
+    right:0;
+    /*
+    transition-delay: 1.2s;
+    */
+}
+
+.toggle-panel p{
+    margin-bottom: 20px;
+}
+
+.toggle-panel .btn{
+    width: 160px;
+    height: 46px;
+    background: transparent;
+    border:2px solid #fff;
+    box-shadow: none;
+}
+
